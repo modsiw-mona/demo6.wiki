@@ -7,7 +7,7 @@ Esto es en **negrita** esto es en _italica_ esto esta `resaltado`
 
 ![LogoUPB] (https://sibcolombia.net/wp-content/uploads/2019/08/logo-upb.png)
 * esta es 
-* una lista ordenada
+* una lista no ordenada
 * [upb](https://www.upb.edu.co/es/home
 
 1. Lista
