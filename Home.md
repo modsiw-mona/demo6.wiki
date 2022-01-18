@@ -1,14 +1,14 @@
-#Este es el Demo 6
-##esto fue editado remotamente
+# Este es el Demo 6
+## esto fue editado remotamente
 
 Esto es en **negrita** esto es en _italica_ esto esta `resaltado`
 
 ![Esta es una imagen](https://upload.wikimedia.org/wikipedia/commons/9/91/Octicons-mark-github.svg)
 
 ![LogoUPB] (https://sibcolombia.net/wp-content/uploads/2019/08/logo-upb.png)
-*esta es 
-*una lista ordenada
-*[upb](https://www.upb.edu.co/es/home
+* esta es 
+* una lista ordenada
+* [upb](https://www.upb.edu.co/es/home
 
 1. Lista
 1. Ordenada
