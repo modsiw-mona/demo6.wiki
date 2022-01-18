@@ -1,5 +1,4 @@
-# DOCUMENTACION DEL DEMO 6
-
+# Este es un titulo h1
 ## Este es un titulo h2
 
 ### Este es un titulo h3
